@@ -1,0 +1,13 @@
+
+ESP32-S3
+Adafruit 5700    Microphone   Amplifier
+3V                VDD           VIN
+GND               GND,L/R       GND,GAIN
+A0                SD
+A1                              SD
+A2                WS
+A3                SCK
+SDA                             DIN
+SCL                             BCLK
+TX                              LRC
+
